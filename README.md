@@ -68,12 +68,12 @@ I am **Darshan Saravari**, a **Full-Stack Developer** and **Android Developer** 
 
 ## 📂 Featured Projects
 
-| Project | Description | Tech Stack | Links |
-|---|---|---|---|
-| 🛒 **Electronic Gadget E-Commerce** | Full-stack store with secure login, inventory management and payments | React, Node.js, Express, MongoDB, JWT, Razorpay | [Live Demo](https://electronic-shop-front-end-darshan.vercel.app) |
-| 🍰 **Bake Track** | Real-time bakery management with inventory, billing and analytics | Java, Firebase, JavaScript, HTML, CSS | [App](https://github.com/DarshanS04/BakeryApp) · [Web](https://github.com/DarshanS04/bakery-management-system) |
-| 📚 **Minor IT Sphere** | Academic resource-sharing Android app for students | Kotlin, XML, Firebase | [Source Code](https://github.com/DarshanS04/MinorITSphereApp) |
-| 🔐 **Secure Text & File Transfer** | Internship work on secure message and file transfer | Python, Encryption, Authentication | [Source Code](https://github.com/DarshanS04/Secure-Text-and-File-Transfer-System) |
+| Project | Description | Tech Stack |
+|---|---|---|
+| 🛒 **Electronic Gadget E-Commerce** | Full-stack store with secure login, inventory management and payments | React, Node.js, Express, MongoDB, JWT, Razorpay |
+| 🍰 **Bake Track** | Real-time bakery management with inventory, billing and analytics | Java, Firebase, JavaScript, HTML, CSS |
+| 📚 **Minor IT Sphere** | Academic resource-sharing Android app for students | Kotlin, XML, Firebase |
+| 🔐 **Secure Text & File Transfer** | Internship work on secure message and file transfer | Python, Encryption, Authentication |
 
 ---
 
